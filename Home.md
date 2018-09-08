@@ -4,8 +4,10 @@
 > 2. API 호출 코드 확인
 
 **2. Python Code 내용**
-
-**3. Reference**
+> 1. excel의 워크시트 설정
+> 2. apikey 등록
+> 3. 만들어질 엑셀파일의 사이즈 및 컬러 설정
+> 4. 검사내용을 엑셀내부에 저장
 
 ## Virustotal API
 > 1. Virustotal에서 제공하는 API 호출 코드를 찾기 위해 [virustotal.com](http://www.virustotal.com)에 접속한다.
